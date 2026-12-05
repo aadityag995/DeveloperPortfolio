@@ -1,5 +1,4 @@
-## Screenshots
-![Backup script success](Screenshots/backup_demo.png)# DeveloperPortfolio
+# DeveloperPortfolio
 
 My computer science fundamentals capstone portfolio.
 
@@ -12,3 +11,6 @@ My computer science fundamentals capstone portfolio.
 ## Profiles
 - GitHub: https://github.com/aadityag995
 - LinkedIn: https://www.linkedin.com/in/aaditya-gupta-3b7981358/
+
+## Screenshots
+![Backup script success](Screenshots/backup_demo.png)
