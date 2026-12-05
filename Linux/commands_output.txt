@@ -1,0 +1,49 @@
+=== ls -la ~ ===
+total 80
+drwxr-x--- 16 aaditya aaditya 4096 Dec  5 01:47 .
+drwxr-xr-x  3 root    root    4096 Dec  4 21:43 ..
+-rw-------  1 aaditya aaditya    0 Dec  5 01:18 .bash_history
+-rw-r--r--  1 aaditya aaditya  220 Feb 13  2026 .bash_logout
+-rw-r--r--  1 aaditya aaditya 3771 Feb 13  2026 .bashrc
+drwx------ 12 aaditya aaditya 4096 Dec  4 22:11 .cache
+drwx------ 16 aaditya aaditya 4096 Dec  5 13:56 .config
+-rw-rw-r--  1 aaditya aaditya  181 Dec  5 01:47 .gitconfig
+drwx------  4 aaditya aaditya 4096 Dec  4 22:07 .local
+-rw-r--r--  1 aaditya aaditya  807 Feb 13  2026 .profile
+drwx------  2 aaditya aaditya 4096 Dec  4 22:07 .ssh
+drwxr-xr-x  2 aaditya aaditya 4096 Dec  4 22:07 Desktop
+drwxrwxr-x  8 aaditya aaditya 4096 Dec  5 00:19 DeveloperPortfolio
+drwxr-xr-x  2 aaditya aaditya 4096 Dec  4 22:07 Documents
+drwxr-xr-x  2 aaditya aaditya 4096 Dec  4 22:07 Downloads
+drwxr-xr-x  2 aaditya aaditya 4096 Dec  4 22:07 Music
+drwxr-xr-x  2 aaditya aaditya 4096 Dec  4 22:07 Pictures
+drwxr-xr-x  2 aaditya aaditya 4096 Dec  4 22:07 Public
+drwxr-xr-x  2 aaditya aaditya 4096 Dec  4 22:07 Templates
+drwxr-xr-x  2 aaditya aaditya 4096 Dec  4 22:07 Videos
+drwx------  6 aaditya aaditya 4096 Dec  5 01:34 snap
+-rw-rw-r--  1 aaditya aaditya    0 Dec  4 22:28 students.txt
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.4  0.5  26420 17508 ?        Ss   13:51   0:04 /usr/lib/systemd/systemd --switched-root --system --deserialize=57 splash
+root           2  0.0  0.0      0     0 ?        S    13:51   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    13:51   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   13:51   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   13:51   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   13:51   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   13:51   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   13:51   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   13:51   0:00 [kworker/0:0H-kblockd]
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           671M  2.4M  668M   1% /run
+/dev/sda2        98G   11G   83G  12% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G  8.0K  1.7G   1% /tmp
+tmpfs           336M   84K  335M   1% /run/user/1000
+/dev/sr0        6.1G  6.1G     0 100% /run/media/aaditya/Ubuntu 26.04.1 LTS amd64
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       1.3Gi       377Mi        17Mi       1.8Gi       2.0Gi
+Swap:          3.8Gi          0B       3.8Gi
