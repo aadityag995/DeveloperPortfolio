@@ -1,4 +1,5 @@
-# DeveloperPortfolio
+## Screenshots
+![Backup script success](Screenshots/backup_demo.png)# DeveloperPortfolio
 
 My computer science fundamentals capstone portfolio.
 

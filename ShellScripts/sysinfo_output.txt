@@ -1,0 +1,11 @@
+System Report | Name: Aaditya Gupta | Roll: 2601010303 | Date: 2026-12-05
+CPU: 12th Gen Intel(R) Core(TM) i5-12450H (2 cores)
+Memory: Total: 3.3Gi, Used: 1.3Gi
+
+Top 3 processes by CPU usage:
+PID COMMAND CPU%
+   5813 ps               100
+   5814 sort             100
+   2872 gnome-shell      2.0
+
+Report generated successfully.
